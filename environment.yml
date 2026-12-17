@@ -1,0 +1,13 @@
+name: coldblob
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - xarray
+  - netcdf4
+  - dask
+  - matplotlib
+  - cartopy
+  - wrf-python

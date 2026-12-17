@@ -1,0 +1,13 @@
+#!/bin/bash
+# Run wrf.exe on NCAR Derecho. Submit from the WRF run directory:  qsub run_wrf.pbs
+# Replace <PROJECT_CODE> with your allocation and load the modules WRF was compiled with.
+#PBS -N coldblob_wrf
+#PBS -A <PROJECT_CODE>
+#PBS -q main
+#PBS -l select=2:ncpus=128:mpiprocs=128
+#PBS -l walltime=12:00:00
+#PBS -j oe
+
+cd "$PBS_O_WORKDIR"
+# module load ...        # same modules used to build WRF
+mpiexec -n 256 -ppn 128 ./wrf.exe
