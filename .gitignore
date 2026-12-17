@@ -1,0 +1,20 @@
+# model input/output (too large for git)
+wrfout_*
+wrfrst_*
+wrfinput_*
+wrfbdy_*
+met_em.*
+*.nc
+
+# run logs
+rsl.*
+*.o[0-9]*
+
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# local analysis output and run links
+output/
+runs/
